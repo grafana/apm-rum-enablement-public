@@ -1,5 +1,5 @@
 # pull official base image
-FROM node:20.16.0-alpine
+FROM node:26.15.0-alpine@sha256:df75aada7d777a1df91caffb68473c444bd6c9704280d878e6d66b4f638a58d3
 
 EXPOSE 8001
 
